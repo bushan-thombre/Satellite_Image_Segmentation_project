@@ -1,0 +1,8 @@
+torch
+torchvision
+rasterio
+geopandas
+shapely
+numpy
+matplotlib
+opencv-python-headless
